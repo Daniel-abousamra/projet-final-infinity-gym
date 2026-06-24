@@ -1,0 +1,1 @@
+<section class="container page"><h1>About Infinity Gym</h1><p>Infinity Gym is a modern fitness center in Brussels that helps people stay healthy and strong.</p><div class="card"><h3>Our Mission</h3><p>We help members improve their fitness through training, motivation, and healthy habits.</p></div></section>
